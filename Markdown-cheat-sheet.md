@@ -108,7 +108,7 @@ The example above renders as:
 
     > This quote block is indented four spaces.
 
-## Lists (Numbered, Bulleted, Checklist)
+## Lists 
 
 ### Numbered list
 
