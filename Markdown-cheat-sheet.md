@@ -154,18 +154,6 @@ This renders as follows:
 
 Whichever syntax you use, `-` or `*`, use it consistently within an article.
 
-### Checklist
-
-Checklists are available for use on Docs via a custom Markdown extension:
-
-```markdown
-> [!div class="checklist"]
-> * List item 1
-> * List item 2
-> * List item 3
-```
-
-Use checklists at the beginning or end of an article to summarize "What will you learn" or "What have you learned" content. Do not add random checklists throughout your articles.
 
 ## Tables
 
