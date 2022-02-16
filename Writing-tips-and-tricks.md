@@ -10,5 +10,23 @@ Conversely, poor-quality user documentation can:
 * Cause user dissatisfaction.
 * Reduce user trust in the documentation, possibly to the extent that they bypass important instructions.
 
+## Topic-based writing
+
+What is topic-based writing? It's a way of writing that is focused on a single topic.
+
+All topics MUST have an introduction (short description) between the topic title and the topic body.
+Do not use sentence fragments. Use complete sentences. Avoid starting short descriptions with phrases such as "This
+the topic describes..." or "This topic is about...."
+Task topics: The short description should explain what the task information helps users accomplish, the benefits of the
+task, or the purpose of the task. Do not simply repeat the title. Try to include information that will help users understand
+when the task is appropriate or why the task is necessary. Avoid stating the obvious, such as "You can use XYZ to do A"
+as the only statement in the short description for Task A. In some cases, add more information about why the task is
+beneficial.
+Concept topics: Introduce the concept and provide a concise answer to the question "What is this?" and in some cases
+"Why do I care about this?" If the concept is unfamiliar, you can start with a brief definition. Avoid using the short
+description to lead in or build up to a topic. The short description paragraph should contain the main point of the
+conceptual topic. The concept's short description should clearly apply to a concept. Avoid turning the concept topic into a
+task. Do not simply repeat the title.
+Reference topics: Briefly describe what the reference item does, what it is, or what it is used for
 
 
