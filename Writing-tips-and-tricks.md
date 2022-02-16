@@ -1,3 +1,9 @@
+>Your content is not clear unless your users can:
+>
+>- Find what they need
+>- Understand what they find
+>- Use what they find to meet their needs
+
 High-quality user documentation can:
 
 * Ensure the effective and systematic operation of the product.
