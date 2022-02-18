@@ -44,3 +44,10 @@ Reference topics: Briefly describe what the reference item does, what it is, or 
 ## Bullet lists
 
 A _bulleted list_, also called an _unordered list_, is a vertical list of items when order is not important. Use bulleted lists when you want to present information that is easily scanned by the reader.
+
+### Appropriate use of bullet lists
+
+Follow these guidelines when you write bulleted lists:
+* If you have four one-word items or less, include them in a paragraph; however, if you want the items to stand out, put them in a list.
+* Use a bulleted list when you have a list of two or more items when any of the items have two words or more.
+* Make sure that the items in a bulleted list use a parallel structure and have the same value.
