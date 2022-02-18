@@ -49,7 +49,11 @@ A _bulleted list_, also called an _unordered list_, is a vertical list of items 
 
 Follow these guidelines when you write bulleted lists:
 * If you have four one-word items or less, include them in a paragraph; however, if you want the items to stand out, put them in a list.
+
 * Use a bulleted list when you have a list of two or more items when any of the items have two words or more.
+
   >If you have one item, a bullet isn't necessary because one item doesn't make a list.
+
 * Make sure that the items in a bulleted list use a parallel structure and have the same value.
+
 * If you want to separate two or more bulleted items with the word _and_ or _or_, place the word in italic on a separate line at the same level of indentation as the bulleted text.
