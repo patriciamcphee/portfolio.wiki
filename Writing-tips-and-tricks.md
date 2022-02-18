@@ -41,4 +41,6 @@ Reference topics: Briefly describe what the reference item does, what it is, or 
 ## Scenario and goal-based writing
 
 
+## Bullet lists
 
+A _bulleted list_, also called an _unordered list_, is a vertical list of items when order is not important. Use bulleted lists when you want to present information that is easily scanned by the reader.
