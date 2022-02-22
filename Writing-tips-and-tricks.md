@@ -88,6 +88,6 @@ Using precise language helps readers to retain information more easily. Long den
 
 
 ## Definitions of Informational Notices
-* **CAUTION **Indicates a potentially hazardous situation that could result in data loss (or other interruption) or equipment damage.
-* **IMPORTANT **Indicates information or criteria that is necessary to perform a procedure correctly.
-* **NOTE **Indicates a clarification of a concept or presents a maintenance tip.
+* **CAUTION** Indicates a potentially hazardous situation that could result in data loss (or other interruption) or equipment damage.
+* **IMPORTANT** Indicates information or criteria that is necessary to perform a procedure correctly.
+* **NOTE** Indicates a clarification of a concept or presents a maintenance tip.
