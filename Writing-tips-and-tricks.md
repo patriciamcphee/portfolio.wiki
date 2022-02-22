@@ -57,3 +57,37 @@ Follow these guidelines when you write bulleted lists:
 * Make sure that the items in a bulleted list use a parallel structure and have the same value.
 
 * If you want to separate two or more bulleted items with the word _and_ or _or_, place the word in italic on a separate line at the same level of indentation as the bulleted text.
+
+## Conciseness
+Using precise language helps readers to retain information more easily. Long dense sentences with a lot of information are difficult for the reader to parse. Such sentences are also difficult to translate.
+
+- Write in a clear, straightforward style.
+
+- Use single and simple words. Unnecessarily complicated information forces readers to work harder to comprehend a concept. 
+  **INCORRECT**  
+  Utilize a manually powered fastener-driving impact device
+
+  **CORRECT**   
+  Use a hammer.
+
+- Cut out unnecessary words. Strive for conciseness by eliminating any word that is not crucial to the sentence.
+  **INCORRECT**
+  Install the drive module in conjunction with the array module.
+  In order to configure the software, a planning checklist is required.
+
+  **CORRECT**
+  Install the drive module with the array module.
+  To configure the software, you need a planning checklist.
+
+- Use concrete nouns. If words are inaccurate or difficult to understand, the reader must either apply extra mental effort to substitute the correct word or “learn” incorrectly.
+  **INCORRECT**
+  These aspects are important considerations for usability.
+
+  **CORRECT**
+  The physical components of the command module are important to its usability.
+
+
+## Definitions of Informational Notices
+* **CAUTION **Indicates a potentially hazardous situation that could result in data loss (or other interruption) or equipment damage.
+* **IMPORTANT **Indicates information or criteria that is necessary to perform a procedure correctly.
+* **NOTE **Indicates a clarification of a concept or presents a maintenance tip.
