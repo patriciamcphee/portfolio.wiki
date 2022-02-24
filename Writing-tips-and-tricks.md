@@ -29,22 +29,19 @@ All topics MUST have an introduction (short description) between the topic title
 Do not use sentence fragments. Use complete sentences. Avoid starting short descriptions with phrases such as "This
 the topic describes..." or "This topic is about...."
 
-Task topics: The short description should explain what the task information helps users accomplish, the benefits of the
-task, or the purpose of the task. Do not simply repeat the title. Try to include information that will help users understand
-when the task is appropriate or why the task is necessary. Avoid stating the obvious, such as "You can use XYZ to do A"
-as the only statement in the short description for Task A. In some cases, add more information about why the task is
-beneficial.
+The three basic topic types are:
 
-Concept topics: Introduce the concept and provide a concise answer to the question "What is this?" and in some cases
-"Why do I care about this?" If the concept is unfamiliar, you can start with a brief definition. Avoid using the short
-description to lead in or build up to a topic. The short description paragraph should contain the main point of the
-conceptual topic. The concept's short description should clearly apply to a concept. Avoid turning the concept topic into a
-task. Do not simply repeat the title.
+* **Task topics:** The should provide information to help users accomplish a task. Describe the benefits of the task or the purpose of the task, or both. Remember, we're writing this so that this task topic can stand on its own. Include information that will help users understand when the task is and why it's necessary. Avoid stating the obvious, such as "You can use XYZ to do A" as the only statement in the short description for Task A. In some cases, add more information about why the task is beneficial. Put yourself in the user's shoes; what's the reason for coming to this topic.
 
-Reference topics: Briefly describe what the reference item does, what it is, or what it is used for
+* **Concept topics:** Introduce the concept and provide a concise answer to the question "What is this?" and in some cases "Why do I care about this?" If the concept is unfamiliar, you can start with a brief definition. Avoid turning the concept topic into a task.
+
+  Remember, this is a "conceptual" or "informational" topic. This is the type of topic a user might reference first to understand the product better before using it or even buying it. In this topic, you'd write about how a feature works. For example, if you wanted to explain how external user authentication works in the product, this is the topic type to use.  In this example, you'd keep the content focused on "how external user authentication works in the product." You're not explaining the high-level concept of how external user authentication works; you're explaining how it works in the product.  Big difference, especially for the user journey. 
+
+* **Reference topics:** A reference topic is not required but can be a useful format for a long table or a list of documents for further reading. It's a relatively flexible topic type, in my opinion, because I think of this topic type as the old school "Appendix" at the end of a guide. Nonetheless, this topic is relatively short because we're keeping it focused on a single subject.  
 
 # Scenario and goal-based writing
 
+--TBD--
 
 # Bullet lists
 
@@ -96,6 +93,9 @@ Using precise language helps readers to retain information more easily. Long den
 
 
 ## Definitions of Informational Notices
+
 * **CAUTION** Indicates a potentially hazardous situation that could result in data loss (or other interruption) or equipment damage.
+
 * **IMPORTANT** Indicates information or criteria that is necessary to perform a procedure correctly.
+
 * **NOTE** Indicates a clarification of a concept or presents a maintenance tip.
