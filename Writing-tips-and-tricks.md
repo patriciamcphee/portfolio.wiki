@@ -36,7 +36,7 @@ JoAnn Hackos’ Four Principles of Minimalism are helpful and useful. They are:
 * Principle Four: Ensure that users can find the information they need
 
 
-But, minimalism, when applied to technical writing, results in content that is:
+Minimalism, when applied to technical writing, results in content that is:
 
 * Understanding of user's journey
 
