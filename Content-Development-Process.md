@@ -15,5 +15,8 @@ Like the writing phase, this phase has an iterative approach. Today, the content
 
 Depending on your organization, there might be controls and mechanisms in place that require a lot of check-offs before publishing the content. For example, Microsoft docs has a bunch of workflows built into GitHub so when you create a pull request for merging, the workflows trigger the checks and balances that they configured.  One trigger is Acrolinx, which checks the Microsoft style guide, voice and tone, and even formatting.  If the score comes back below 80%, the content cannot be published until fixed.  This is just one example of controls and mechanisms behind the scenes that are required before publishing.  Check your organization.  It may be that your marketing team needs to sign off on the content before it's published.  
 
-# Archiving
+# Maintenance Phase
+This phase is ongoing. It's the one thing I've seen a lot of technical writers neglect. What do I really mean by the "maintenance" phase? It means keeping your documents fresh and up to date.  Just because it's delivered doesn't mean you can't go back in and make clarifications on something.  I've often found when I've gone back to a topic that I finished I notice things that can be improved.  For example, I might see a paragraph that isn't that easy to scan so I'll rework it so it's either in a table or bullet list.  Something that'll make the content easier to scan and read. Remember, readers scan; they don't read.
+
+# Archiving Phase
 Today, archiving older versions is done digitally.  For example, I use Docusaurus for my content and I can implement versioning where I can retain older versions. Plus, professionally done technical content is always integrated into a version control system like GitHub or other CMS for DITA projects.
