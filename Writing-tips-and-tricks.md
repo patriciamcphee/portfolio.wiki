@@ -21,13 +21,32 @@ Conversely, poor-quality user documentation can:
 
 Based on the research of John M. Carroll at IBM’s Watson Research Center, minimalism is text-based learning that encourages exploration of technology rather than rote learning. To apply minimalism to writing, use fewer words in action-oriented text. Cut back on descriptions. Eschew useless information. Useful information shows rather than tells, and allows a reader to act. It eliminates ROT – the redundant, outdated, and trivial.
 
+JoAnn Hackos’ Four Principles of Minimalism are helpful and useful. They are:
+
+* Principle One: Focus on an action-oriented approach
+
+* Principle Two: Ensure you understand the users’ world
+
+* Principle Three: Recognize the importance of troubleshooting information
+
+* Principle Four: Ensure that users can find the information they need
+
+
+But, minimalism, when applied to technical writing, results in content that is:
+
+* Understanding of user's journey
+
+* Usable
+
+* Minimal
+
+* Appropriate
+
+* Findable
+
 # Topic-based writing
 
 What is topic-based writing? It's a way of writing that is focused on a single topic.
-
-All topics MUST have an introduction (short description) between the topic title and the topic body.
-Do not use sentence fragments. Use complete sentences. Avoid starting short descriptions with phrases such as "This
-the topic describes..." or "This topic is about...."
 
 The three basic topic types are:
 
