@@ -50,8 +50,11 @@ JoAnn Hackos’ Four Principles of Minimalism are helpful and useful. They are:
 
 ## Four minimalist writing principles
 1. **Choose an action-oriented approach.** Emphasize tasks before you explain concepts and ensure that tasks follow a real workflow.
-1.** Focus on users’ real goals.** Anchor everything that you write in the task domain rather than the tool domain. For example, do not lead with tabs or menu items (“the Home tab enables you to change fonts”); lead with what you can do through them (“Change fonts through the Home tab”).
+
+1. ** Focus on users’ real goals.** Anchor everything that you write in the task domain rather than the tool domain. For example, do not lead with tabs or menu items (“the Home tab enables you to change fonts”); lead with what you can do through them (“Change fonts through the Home tab”).
+
 1. **Support error recognition and recovery.** Provide steps to recover from mistakes whenever errors are likely to occur, and provide carefully labeled troubleshooting steps within procedures.
+
 1. **Support information access.** Readers view technical content as a series of answers to questions that they have about the product. Craft your headings, labels, and topic sentences accordingly.
 
 # Topic-based writing
