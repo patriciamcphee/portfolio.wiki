@@ -7,13 +7,17 @@
 High-quality user documentation can:
 
 * Ensure the effective and systematic operation of the product.
+
 * Support user learning and reduce user support costs.
+
 * Increase brand reputation and loyalty.
 
 Conversely, poor-quality user documentation can:
 
 * Frustrate or confuse users.
+
 * Cause user dissatisfaction.
+
 * Reduce user trust in the documentation, possibly to the extent that they bypass important instructions.
 
 
@@ -94,20 +98,20 @@ Using precise language helps readers to retain information more easily. Long den
 
 - Cut out unnecessary words. Strive for conciseness by eliminating any word that is not crucial to the sentence.
 
-  **INCORRECT**
-  Install the drive module in conjunction with the array module.
+  **INCORRECT**   
+  Install the drive module in conjunction with the array module. 
   In order to configure the software, a planning checklist is required.
 
-  **CORRECT**
+  **CORRECT**   
   Install the drive module with the array module.
   To configure the software, you need a planning checklist.
 
 - Use concrete nouns. If words are inaccurate or difficult to understand, the reader must either apply extra mental effort to substitute the correct word or “learn” incorrectly.
 
-  **INCORRECT**
+  **INCORRECT**   
   These aspects are important considerations for usability.
 
-  **CORRECT**
+  **CORRECT**   
   The physical components of the command module are important to its usability.
 
 
