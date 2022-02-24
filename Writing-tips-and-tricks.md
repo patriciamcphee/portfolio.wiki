@@ -57,6 +57,8 @@ JoAnn Hackos’ Four Principles of Minimalism are helpful and useful. They are:
 
 1. **Support information access.** Readers view technical content as a series of answers to questions that they have about the product. Craft your headings, labels, and topic sentences accordingly.
 
+One of the most valuable changes you can make to your content is applying minimalism. Take the opportunity to learn how to apply minimalism to your content. It not only improves your content, but it also makes your users happier and less frustrated (leading to customer satisfaction improvements). It also allows you to further define and refine your entire content strategy.
+
 # Topic-based writing
 
 What is topic-based writing? It's a way of writing that is focused on a single topic.
