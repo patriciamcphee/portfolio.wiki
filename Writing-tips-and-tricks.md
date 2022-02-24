@@ -91,7 +91,7 @@ Using precise language helps readers to retain information more easily. Long den
 - Use single and simple words. Unnecessarily complicated information forces readers to work harder to comprehend a concept. 
 
   **INCORRECT**  
-  Utilize a manually powered fastener-driving impact device
+  Utilize a manually powered fastener-driving impact device.
 
   **CORRECT**   
   Use a hammer.
@@ -99,11 +99,11 @@ Using precise language helps readers to retain information more easily. Long den
 - Cut out unnecessary words. Strive for conciseness by eliminating any word that is not crucial to the sentence.
 
   **INCORRECT**   
-  Install the drive module in conjunction with the array module. 
+  Install the drive module in conjunction with the array module.   
   In order to configure the software, a planning checklist is required.
 
   **CORRECT**   
-  Install the drive module with the array module.
+  Install the drive module with the array module.   
   To configure the software, you need a planning checklist.
 
 - Use concrete nouns. If words are inaccurate or difficult to understand, the reader must either apply extra mental effort to substitute the correct word or “learn” incorrectly.
