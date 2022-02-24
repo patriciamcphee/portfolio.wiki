@@ -1,7 +1,4 @@
-# Minimalism
 
-
-Based on the research of John M. Carroll at IBM’s Watson Research Center, minimalism is text-based learning that encourages exploration of technology rather than rote learning. To apply minimalism to writing, use fewer words in action-oriented text. Cut back on descriptions. Eschew useless information. Useful information shows rather than tells, and allows a reader to act. It eliminates ROT – the redundant, outdated, and trivial.
 
 # Content Strategy
 
