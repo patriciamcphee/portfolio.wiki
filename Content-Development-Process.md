@@ -10,6 +10,7 @@ This phase is where you'll do most of your work.  You'll find out more about the
 # Writing Phase
 This phase is an iterative phase where you work closely with the SME, Product Managers, Marketing, and any other knowledgeable person.  Here you'll, do the **Initial interview with SMEs -> Write -> Review -> Update -> Review -> and the cycle continues until the content is approved**.  I say content because technical writing focuses on module writing; in chunks of information that can stand on its own as a topic or be integrated into a bigger document. This "chunking" of content is the [Minimalism](https://www.stilo.com/2017/05/04/dita-and-minimalism/#:~:text=Minimalism%2C%20when%20applied%20to%20technical%20writing%2C%20should%20result,2%20Usable%203%20Minimal%204%20Appropriate%205%20Findable) approach. Minimalism is an art, and just like Content Design, it's a way of thinking. Think like the user. 
 
+
 # Delivery Phase
 Like the writing phase, this phase has an iterative approach. Today, the content is online and most commonly integrated into the release pipeline.  You'll deliver content that is aligned with the items of a particular Sprint. This is where using minimalism to write the content in smaller chunks works because in a sprint you're focused on one user story of the product feature. You're not focused on writing an entire guide from end-to-end, you're focused on sections of it. It's still the iterative approach
 
