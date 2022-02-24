@@ -16,7 +16,12 @@ Conversely, poor-quality user documentation can:
 * Cause user dissatisfaction.
 * Reduce user trust in the documentation, possibly to the extent that they bypass important instructions.
 
-## Topic-based writing
+
+# Minimalism
+
+Based on the research of John M. Carroll at IBM’s Watson Research Center, minimalism is text-based learning that encourages exploration of technology rather than rote learning. To apply minimalism to writing, use fewer words in action-oriented text. Cut back on descriptions. Eschew useless information. Useful information shows rather than tells, and allows a reader to act. It eliminates ROT – the redundant, outdated, and trivial.
+
+# Topic-based writing
 
 What is topic-based writing? It's a way of writing that is focused on a single topic.
 
@@ -38,14 +43,14 @@ task. Do not simply repeat the title.
 
 Reference topics: Briefly describe what the reference item does, what it is, or what it is used for
 
-## Scenario and goal-based writing
+# Scenario and goal-based writing
 
 
-## Bullet lists
+# Bullet lists
 
 A _bulleted list_, also called an _unordered list_, is a vertical list of items when order is not important. Use bulleted lists when you want to present information that is easily scanned by the reader.
 
-### Appropriate use of bullet lists
+## Appropriate use of bullet lists
 
 Follow these guidelines when you write bulleted lists:
 * If you have four one-word items or less, include them in a paragraph; however, if you want the items to stand out, put them in a list.
@@ -58,12 +63,13 @@ Follow these guidelines when you write bulleted lists:
 
 * If you want to separate two or more bulleted items with the word _and_ or _or_, place the word in italic on a separate line at the same level of indentation as the bulleted text.
 
-## Conciseness
+# Conciseness
 Using precise language helps readers to retain information more easily. Long dense sentences with a lot of information are difficult for the reader to parse. Such sentences are also difficult to translate.
 
 - Write in a clear, straightforward style.
 
 - Use single and simple words. Unnecessarily complicated information forces readers to work harder to comprehend a concept. 
+
   **INCORRECT**  
   Utilize a manually powered fastener-driving impact device
 
@@ -71,6 +77,7 @@ Using precise language helps readers to retain information more easily. Long den
   Use a hammer.
 
 - Cut out unnecessary words. Strive for conciseness by eliminating any word that is not crucial to the sentence.
+
   **INCORRECT**
   Install the drive module in conjunction with the array module.
   In order to configure the software, a planning checklist is required.
@@ -80,6 +87,7 @@ Using precise language helps readers to retain information more easily. Long den
   To configure the software, you need a planning checklist.
 
 - Use concrete nouns. If words are inaccurate or difficult to understand, the reader must either apply extra mental effort to substitute the correct word or “learn” incorrectly.
+
   **INCORRECT**
   These aspects are important considerations for usability.
 
