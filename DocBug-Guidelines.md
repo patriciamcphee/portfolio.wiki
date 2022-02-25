@@ -63,10 +63,10 @@ _{A brief summary of the bug, mostly within 60 words or below. Make sure your su
 
 ### Template
 ```
-[ ] Update content
+[x] Update content
 [ ] New content
 ---
-[ ] User/Admin guide
+[x] User/Admin guide
 [ ] Deployment guide
 [ ] Troubleshooting guide
 
