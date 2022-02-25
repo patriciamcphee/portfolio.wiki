@@ -53,3 +53,41 @@ Before launching features, there should be a launch plan and checklist. These en
 Although you can choose to include these in more detailed product specs, they are often similar, and I reserve these for more detailed execution documents vs. simple one-pagers.
 
 Don't keep these documents up to date after shipping the first version, as it adds too much overhead. Features evolve during development, and the purpose of this document is to act as a central starting point to get everyone on the same page. The source of truth usually moves to whatever product/project management tool you use for your roadmap.
+
+# Principles for writing a great one-pager
+
+Good one-pagers are powerful. Lazy one-pagers are piece of paper. Here’s how you ensure you write a powerful one-pager.
+
+
+## Focus on outcomes, not outputs
+Focus your one-pager on a customer outcome, not a team output. For example, “allow customers to build a relationship with their customers post-purchase” vs. “enable automated follow-up emails.” As a general rule, don’t mention any features. Remember, you’re not writing a spec.
+
+
+## Identify ONE compelling outcome
+Choose only one outcome, and make sure it’s a compelling one. A compelling outcome is valuable to both the customer (it solves a painful problem in the desired way) and the business (it positively impacts a key metric).
+
+
+## Remember your audience
+One pagers are primarily for your team. Make sure the information you include is accessible; anyone in the company, technical or not, should understand it.
+
+
+## Be concise
+Aim for one page of easily consumed, inspiring information.
+
+
+## Show don’t tell
+Customers give the best customer context. Wherever possible, use customer data: actual quotes, screenshots of customer conversations, or graphs of customer findings.
+
+
+## Make it actionable
+Outline a specific product hypothesis your team can test and quantify. If they can’t test it, it’s not a hypothesis.
+
+
+## Encourage collaboration
+Great one-pagers center your team around why. As in, “why are we doing this?” They also prompt hard questions, equip your team to challenge your assumptions, and encourage creative solutions.
+
+
+## Revise often
+A good one-pager is a living document that sticks with your team throughout testing and execution. Set a timeline for measuring your success metrics and revisit those often. You also want to update the one-pager whenever you uncover new data for the customer challenge and background context.
+
+And remember, shipping isn’t the end goal; learning is. If you want to make the best bet possible, learn fast and do your research. As Bernadette Jiwa said, “whoever gets closest to their customer wins.”
