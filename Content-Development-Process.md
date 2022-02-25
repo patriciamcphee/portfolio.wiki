@@ -1,4 +1,4 @@
-# Daily Technical Writing Process
+# Daily process
 
 |**If you attend a daily standup**|**If no daily standup**|
 | :- | :- |
