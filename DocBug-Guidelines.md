@@ -1,4 +1,4 @@
-The number one guideline that I can't express enough here is to look through the documentation to see if it's documented before asking the technical writer. The content is constantly changing, and you never know the content might be there. This will be easier once the online help is deployed. 
+The number one guideline that I can't express enough here is to look through the documentation to see if it's documented before asking the technical writer. The content is constantly changing, and you never know the content might be there.  
 
 Do your due diligence. We're a team. Let's work together.
 
