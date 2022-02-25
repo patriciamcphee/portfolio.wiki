@@ -4,7 +4,7 @@
 | :- | :- |
 |<p>- Go through the bugs mentioned in the standup to verify if they impact documentation.</p><p>- Prioritize the rest of the day by working on sprint work items.</p><p>- Work with the PMs and Devs on what the impacts are and document them.</p><p>- Continuously conduct audits of existing content to identify areas for improvement. This could be editing for clarity, fixing spelling and grammar issues, and verifying the accuracy and completeness of the content. </p><p>- Address ad-hoc issues as they come up. This could be addressing a newly discovered bug with the PM to discuss the wording for the UI or user guide or both. This can take up most of my day because a lot of the ad-hoc issues are unplanned sprint work items. </p>|<p>- Prioritize your day by working sprint work items. Complete at least two tasks/action items per day, but the goal is to complete three per day.</p><p>- Continuously conduct audits of existing content to identify areas for improvement. This could be editing for clarity, fixing spelling and grammar issues, and verifying the accuracy and completeness of the content. </p><p>- Address ad-hoc issues as they come up. This could be addressing a newly discovered bug with the PM to discuss the wording for the UI or user guide or both. This can take up most of my day because a lot of the ad-hoc issues are unplanned sprint work items.</p>|
 
-# End-to-end content development process
+# End-to-end process
 
 ## Planning Phase
 This phase is where you'll do most of your work.  You'll find out more about the user's needs, their journey, what they expect, and what they require. You'll also learn more about the product to help define what's needed in terms of product documentation.   
