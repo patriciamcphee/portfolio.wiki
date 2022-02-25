@@ -37,4 +37,3 @@ This phase is ongoing. It's the one thing I've seen a lot of technical writers n
 
 ## Archiving Phase
 Today, archiving older versions is done digitally.  For example, I use Docusaurus for my content and I can implement versioning where I can retain older versions and allow the user to select the version they want. Plus, professionally done technical content is always integrated into a version control system like GitHub or other CMS for DITA projects.
-
