@@ -27,7 +27,7 @@ With the press release, you leap into the future and imagine how you want a cust
 - Put the most important info first. No one reads past the first paragraph (don't bury the lead).  
 - Only include metrics and data that matter to your customer (for example, their time and money).
 - Tell a compelling story.
-- Include Keyavi Confidential on the bottom.
+- Include a confidential disclosure at on the bottom.
 - Write your headline last - make it succinct and compelling. 
 
 ## Suggested Press Release outline
@@ -36,15 +36,15 @@ _Every situation is different; use this to help you get started._
 - **Headline** that is short, compelling. 
 - **One-Sentence Summary (the gist)** describing what you're launching and the most important benefit the customer will receive. 
 - **Date** of your future launch to inform the reader that it hasn't yet launched and sets the expectation when it will launch.
-- **Start With the Customer** in the first sentence of the body precisely state who the customer is and the benefit you will provide. 
+- **Start With the Customer** in the first sentence of the body precisely states who the customer is and the benefit you will provide. 
 - **Describe What You're Launching** by using words your customer will understand. 
 - **The Opportunity or The Problem** must be customer-focused. Clearly explain the opportunity or the problem that needs to be solved. Don't falsely amplify the problem or opportunity. Be factual but compelling. 
 - **The Approach or The Solution** clearly explaining your vision for making the most of an opportunity that benefits the customer or how you will solve the customer's problem. 
-- **Quote a Keyavi Leader** to show that you have support for your idea. The leader quote should capture the value that will be provided to the customer. Don't make this up.   
+- **Quote a leader** to show that you have support for your idea. The leader quote should capture the value that will be provided to the customer. Don't make this up.   
 - **Describe the Customer Experience** by explaining how they will discover and use what you propose and the value they will gain. Your goal with this paragraph is to motivate the reader to try it out. 
 - **A Customer Testimonial** is made up, but should be specific, believable, and sound like a human said them. Use the testimonial to reinforce why the customer cares about what you're launching. 
 - **Call to Action** by directing the reader to where they can go to get started, for example, a link.
-- **Keyavi Confidential** is included in the footer.
+- **Confidential** is included in the footer.
 
 # FAQs
 The FAQs get you into the details.  It’s a tool to unpack assumptions.   You need to have two separate sections in your FAQs: Customer FAQs and Stakeholders FAQs.  By asking and answering these questions you anticipate the customer’s needs and the important topics your stakeholders will ask about. Learn More about creating FAQs 
@@ -71,7 +71,7 @@ The FAQs get you into the details.  It’s a tool to unpack assumptions.   You n
 1. How will this raise the bar for the customer experience?
 2. Why is this customer problem/opportunity important right now?
 3. What are your measures of success?
-4. How does this fit into the overall Keyavi experience (How does it integrate)? 
+4. How does this fit into the overall user experience (How does it integrate)? 
 5. What’s your plan for rolling this out globally?
 6. What’s your plan for mobile?  
 7. What’s provoking the most internal debate?
