@@ -6,9 +6,6 @@ The number one guideline that I can't express enough here is to look through the
 
 # Tags 
 
- _Required_
-
-
 Use tags to help the technical writer filter through the docbugs. 
 
 - DocBug (if anything, this one must be included)
