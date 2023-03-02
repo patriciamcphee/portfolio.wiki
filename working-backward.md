@@ -17,7 +17,7 @@ Before beginning, answer these five questions, so you have clear answers to help
 >Creative director of A List Apart, Jeffrey Zeldman, stated in 2008:
 >_Content precedes design. Design in the absence of content is not design. It's decoration._
 
-# Press Release 
+# [Press Release](https://www.linkedin.com/pulse/working-backwards-press-release-template-example-ian-mcallister/)
 With the press release, you leap into the future and imagine how you want a customer to feel and what you want them to say when they experience the product, feature, or service you want to build.  When you write your press release, imagine your customer will read it. It’s a one-page narrative explaining your vision using customer-centric language. 
 
 ## Tips for creating a Press Release
